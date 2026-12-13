@@ -2,7 +2,7 @@
 
 **Senior Network Administrator**
 
-Enterprise infrastructure architecture and network security, grounded in more than 20 years of international IT engineering and consulting. Focus areas include enterprise compute, high-availability virtualization, storage, hybrid connectivity, secure modernization and operational resilience.
+Over 20 years of international IT experience, delivering infrastructure, networking, cybersecurity and technology modernization solutions across more than 80 organizations, from small businesses to complex enterprise environments. Focus areas include enterprise compute, high-availability virtualization, storage, hybrid connectivity, secure modernization and operational resilience.
 
 ## Professional focus
 
