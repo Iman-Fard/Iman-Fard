@@ -2,7 +2,7 @@
 
 **Senior Network Administrator**
 
-I bring more than 20 years of professional IT experience to enterprise infrastructure, network engineering, cybersecurity and secure infrastructure modernization.
+Enterprise infrastructure architecture and network security, grounded in more than 20 years of international IT engineering and consulting. Focus areas include enterprise compute, high-availability virtualization, storage, hybrid connectivity, secure modernization and operational resilience.
 
 ## Professional focus
 
@@ -13,7 +13,7 @@ I bring more than 20 years of professional IT experience to enterprise infrastru
 
 ## AI and research interests
 
-I explore secure AI agents, Model Context Protocol (MCP), AIOps and human-supervised automation through applied learning and synthetic lab demonstrations. These interests and experiments are distinct from verified production implementations and published research.
+AI-assisted engineering and synthetic lab demonstrations explore secure AI agents, Model Context Protocol (MCP), AIOps and human-supervised automation. These interests and experiments are distinct from verified production implementations and published research.
 
 ## Professional profiles
 
