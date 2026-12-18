@@ -23,3 +23,15 @@ AI-assisted engineering and synthetic lab demonstrations explore secure AI agent
 - [ORCID](https://orcid.org/0009-0000-8901-3673)
 - [Microsoft Learn](https://learn.microsoft.com/en-us/users/imanmaalhagh-4699/)
 - [Google Developer profile](https://me.developers.google.com/u/106302627494872673549)
+
+## فارسی
+
+<div dir="rtl">
+
+**ایمان مع الحق فرد**
+
+مدیر ارشد شبکه با بیش از ۲۰ سال تجربهٔ بین‌المللی در فناوری اطلاعات و سابقهٔ همکاری با بیش از ۸۰ سازمان مختلف. حوزه‌های حرفه‌ای شامل معماری زیرساخت سازمانی، مهندسی شبکه، امنیت سایبری، استقرار مدل‌های زبانی محلی و خودکارسازی هوشمند است.
+
+[وب‌سایت حرفه‌ای فارسی](https://iman-fard.github.io/fa/) · [پلتفرم تخصصی فارسی](https://iman-professional-platform-production.iman-professional-platform.workers.dev/fa/)
+
+</div>
